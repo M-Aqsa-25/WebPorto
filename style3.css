@@ -1,0 +1,255 @@
+
+body {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 20px;
+    background-color: #0d1117; 
+    color: #c9d1d9; 
+    font-family: 'Fira Code', 'Consolas', 'Courier New', monospace;
+    line-height: 1.6;
+}
+
+h1, h2, h3 {
+    color: #58a6ff; 
+    font-family: 'Fira Code', 'Consolas', monospace;
+}
+
+h1::before, h2::before {
+    content: "> "; 
+    color: #2ea043;
+}
+section h2 {
+    text-align: center;
+}
+
+p {
+    font-size: 15px;
+}
+
+hr {
+    display: none;
+}
+
+header {
+    background-color: #161b22;
+    padding: 12px 20px;
+    border-radius: 8px;
+    border: 1px solid #30363d;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
+    margin-bottom: 20px;
+}
+
+nav ul {
+    list-style-type: none;
+    padding: 0; 
+    margin: 0; 
+    display: flex; 
+    gap: 15px; 
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+nav a {
+    text-decoration: none;
+    color: #8b949e;
+    font-weight: bold;
+    padding: 6px 12px;
+    border-radius: 6px;
+    transition: all 0.2s ease-in-out;
+}
+
+nav a:hover {
+    background-color: #21262d;
+    color: #3fb950; 
+}
+
+section {
+    background-color: #161b22;
+    padding: 25px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+    border: 1px solid #30363d;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.3);
+}
+
+#beranda {
+    text-align: center;
+}
+
+#beranda h1 {
+    font-size: 2.2;
+    margin-bottom: 10px;
+}
+
+#beranda button {
+    background-color: #238636;
+    color: #ffffff;
+    border: 1px solid #2ea043;
+    padding: 10px 20px;
+    border-radius: 6px;
+    font-size: 15px;
+    font-family: inherit;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+#beranda button:hover {
+    background-color: #2ea043;
+}
+
+#tentang {
+    text-align: center;
+}
+
+#tentang img {
+    border-radius: 8px;;
+    width: 200px;
+    height: auto;
+}
+#tentang .tentang-container {
+    display: flex;
+    align-items: left;
+    justify-content: left;
+    gap: 20px;
+    text-align: center;
+    margin-top: 15px;
+}
+
+#pendidikan {
+    text-align: center;
+}
+
+#pendidikan table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+    background-color: #0d1117;
+}
+
+#pendidikan th, 
+#pendidikan td {
+    border: 1px solid #303d38;
+    padding: 12px;
+    text-align: left;
+}
+
+#pendidikan th {
+    background-color: #21262d;
+    color: #58a6ff;
+}
+
+#keahlian {
+    text-align: center;
+}
+
+#keahlian ol {
+    display: inline-block;
+    text-align: left;
+    background-color: #0d1117;
+    padding: 15px 30px 15px 40px;
+    border-radius: 6px;
+    border: 1px solid #30363d;
+}
+
+#proyek article {
+    text-align: center;
+    background-color: #0d1117;
+    border: 1px solid #30363d;
+    padding: 15px;
+    margin-top: 10px;
+    border-radius: 6px;
+}
+
+#proyek h3 {
+    color: #3fb950;
+}
+
+#proyek a {
+    color: #58a6ff;
+}
+
+#kontak {
+    text-align: center;
+}
+
+#kontak a {
+    color: #58a6ff; 
+    text-decoration: none;
+}
+
+#kontak a:hover {
+    text-decoration: underline;
+}
+
+#kontak a:visited {
+    color: #58a6ff; 
+}
+
+.contact-form form input, 
+.contact-form form textarea {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    background-color: #0d1117;
+    color: #c9d1d9;
+    border: 1px solid #30363d;
+    border-radius: 6px;
+    font-family: inherit;
+    box-sizing: border-box;
+}
+
+.contact-form form input:focus, 
+.contact-form form textarea:focus {
+    outline: none;
+    border-color: #58a6ff;
+}
+.contact-form h1 {
+    text-align: center;
+}
+button.aksa {
+    background-color: #238636;
+    color: white;
+    border: 1px solid #2ea043;
+    padding: 10px 20px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-family: inherit;
+    margin-top: 10px;
+}
+
+button.aksa:hover {
+    background-color: #2ea043;
+}
+
+/* Footer */
+footer {
+    background-color: #161b22;
+    color: #8b949e;
+    padding: 20px;
+    border-radius: 8px;
+    border: 1px solid #30363d;
+    margin-top: 30px;
+    text-align: center;
+}
+
+footer h3 {
+    color: #58a6ff;
+}
+
+footer ul {
+    list-style-type: none;
+    padding: 0;
+    display: flex;
+    gap: 15px;
+    justify-content: center;
+}
+
+footer a {
+    color: #8b949e;
+    text-decoration: none;
+}
+
+footer a:hover {
+    color: #3fb950;
+    text-decoration: underline;
+}

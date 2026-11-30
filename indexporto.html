@@ -1,0 +1,206 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portofolio Saya</title>
+    <link rel="stylesheet" href="style3.css" />
+    <style>
+      nav ul,
+      footer ul {
+        display: flex;
+        list-style: none;
+        padding: 0;
+        margin: 0;
+        gap: 15px;
+      }
+
+      nav a,
+      footer a {
+        text-decoration: none;
+        color: #0066cc;
+        font-weight: 500;
+      }
+
+      nav a:hover,
+      footer a:hover {
+        text-decoration: underline;
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <nav>
+        <ul>
+          <li><a href="#beranda">Beranda</a></li>
+          <li><a href="#tentang">Tentang</a></li>
+          <li><a href="#pendidikan">Pendidikan</a></li>
+          <li><a href="#keahlian">Keahlian</a></li>
+          <li><a href="#proyek">Proyek</a></li>
+          <li><a href="#kontak">Kontak</a></li>
+        </ul>
+        <span id="jamTerminal" style="color: #58a6ff; font-family: monospace; margin-left: auto;"></span>      </nav>
+    </header>
+    <hr />
+
+    <main>
+      <section id="beranda">
+        <h1 id="nama">Profil Saya</h1>
+        <br />
+        <a
+          href="https://drive.google.com/file/d/1_2gWTlk-D9b3n-vlbUxkSz17bXNouVYX/view?usp=drive_link"
+        >
+          <button type="button" id="tombol">Unduh CV saya</button></a
+        >
+      </section>
+      <hr />
+
+      <section id="tentang">
+        <h2>Tentang Saya</h2>
+        <div class="tentang-container">
+          <img src="aqsa3.png" alt="Foto Profil Saya" width="250" />
+          <p>
+            Halo, saya Muhammad Aqsah Aufasyaif, seorang mahasiswa tingkat awal
+            jurusan
+            <i>Pendidikan Ilmu Komputer</i> di Universitas Pendidikan Indonesia
+            (UPI). Saya memiliki ketertarikan besar dalam pengembangan web,
+            logika pemrograman, arsitektur jaringan komputer, serta pemanfaatan
+            hal baru dan menciptakan solusi digital yang bermanfaat
+          </p>
+        </div>
+      </section>
+      <hr />
+
+      <section id="pendidikan">
+        <h2>Riwayat pendidikan</h2>
+        <table border="1">
+          <tr>
+            <th>Tingkat</th>
+            <th>Nama Instansi</th>
+            <th>Tahun</th>
+          </tr>
+          <tr>
+            <td>SLTA</td>
+            <td>SMK PU N BANDUNG</td>
+            <br />
+            <td>2022-2025</td>
+          </tr>
+          <tr>
+            <td>S1</td>
+            <td>Universitas Pendidikan Indonesia</td>
+            <td>2025-sekarang</td>
+          </tr>
+        </table>
+      </section>
+      <hr />
+      <section id="keahlian">
+        <h2>Keahlian saya</h2>
+        <ol id="listKeahlian"></ol>
+      </section>
+      <hr />
+      <section id="proyek">
+        <h2>Proyek</h2>
+        <p>Proyek saya:</p>
+        <article>
+          <h3>1.Program Parkir Otomatis</h3>
+          <p>
+            Program berbasis CLI untuk mengelola sistem parkir kendaraan
+            menggunakan pemrograman bahasa C.
+          </p>
+          <a
+            href="https://github.com/M-Aqsa-25/program-parkir-otomatis-c"
+            target="_blank"
+            class="linkProyek"
+          >
+            Klik di sini untuk melihat proyek
+          </a>
+          <h3>2.Program Clustering Aktivitas Mahasiswa</h3>
+          <p>
+            Penerapan algoritma K-Means untuk mengelompokkan aktivitas mahasiswa
+            berdasarkan data <b>screentime</b> dari hasil survei.
+          </p>
+          <a
+            href="https://github.com/M-Aqsa-25/Clustering-Aktivitas-Mahasiswa"
+            target="_blank"
+            class="linkProyek"
+          >
+            Klik di sini untuk melihat proyek
+          </a>
+          <h3>
+            3.Media Pembelajaran Motion Graph dengan Materi Topologi Jaringan
+          </h3>
+          <p>
+            Video media pembelajaran yang menjelaskan berbagai macam bentuk
+            topologi jaringan
+          </p>
+          <a
+            href="https://drive.google.com/file/d/113rdNbBoUJvGKTW5vaa3CdaXSl0AeFbD/view?usp=sharing"
+            target="_blank"
+            class="linkProyek"
+          >
+            Klik di sini untuk melihat proyek
+          </a>
+        </article>
+      </section>
+      <hr />
+
+      <section id="kontak">
+        <h2>Kontak</h2>
+        <p>Silahkan hubungi saya melalui kontak berikut</p>
+        <p>Email: MUHAMMADAQSAH@student.upi.edu</p>
+        <p>
+          WhatsApp:
+          <a href="https://wa.me/6285755624619" target="_blank">085755624619</a>
+        </p>
+      </section>
+      <hr />
+
+      <main class="container">
+        <section class="contact-form">
+          <h1>Butuh Bantuan?</h1>
+          <p>
+            Kirim pesan atau pertanyaanmu <br />
+            Silahkan isi form di bawah ini
+          </p>
+          <form id="formKontak">
+            <p>
+              <label for="nama">Nama Lengkap:</label>
+              <input type="text" id="nama" name="nama" />
+            </p>
+            <p>
+              <label for="email">Email:</label>
+              <input type="email" id="email" name="email" />
+            </p>
+            <p>
+              <label for="tanggal">Tanggal Lahir:</label>
+              <input type="date" id="tanggal" name="tanggal" />
+            </p>
+
+            <p>
+              <label for="pesan">Pesan:</label><br />
+              <textarea id="pesan" rows="4" cols="30"></textarea>
+              <br><span id="jumlahKarakter" style="font-size: 12px; color: gray;">0 karakter</span>
+            </p>
+            <p id="pesanForm" style="font-weight: bold;"></p>
+            <button type="submit" class="aksa" id="tampilPesan">Kirim</button>
+          </form>
+        </section>
+      </main>
+
+      <hr />
+      <footer>
+        <h3>Navigasi cepat</h3>
+        <ul>
+          <li><a href="#beranda">Beranda</a></li>
+          <li><a href="#tentang">Tentang</a></li>
+          <li><a href="#pendidikan">Pendidikan</a></li>
+          <li><a href="#keahlian">Keahlian</a></li>
+          <li><a href="#proyek">Proyek</a></li>
+          <li><a href="#kontak">Kontak</a></li>
+        </ul>
+        <p><b>&copy: Muhammad Aqsah Aufasyaif.</b></p>
+      </footer>
+    </main>
+    <script src="main.js"></script>
+  </body>
+</html>
