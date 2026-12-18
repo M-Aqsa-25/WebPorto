@@ -4,6 +4,13 @@
   box-sizing: border-box;
 }
 
+html,
+body {
+  width: 100%;
+  max-width: 100%;
+  overflow-x: hidden;
+}
+
 body {
   max-width: 1000px;
   margin: 0 auto;
@@ -12,7 +19,6 @@ body {
   color: #c9d1d9;
   font-family: "Fira Code", "Consolas", "Courier New", monospace;
   line-height: 1.6;
-  overflow-x: hidden;
 }
 
 h1,
@@ -96,6 +102,7 @@ section {
   border-radius: 8px;
   border: 1px solid #30363d;
   box-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
+  min-width: 0;
 }
 
 #beranda {
@@ -127,21 +134,51 @@ section {
   text-align: center;
 }
 
-#tentang img {
+#tentang .tentang-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  text-align: center;
+  margin-top: 15px;
+  width: 100%;
+  min-width: 0;
+}
+
+#tentang .tentang-container img {
   border-radius: 8px;
-  width: 220px;
-  max-width: 100%;
+  width: 100%;
+  max-width: 220px;
   height: auto;
+  display: block;
   flex-shrink: 0;
 }
 
-#tentang .tentang-container {
-  display: flex;
-  align-items: center;
-  justify-content: flex-start;
-  gap: 20px;
-  text-align: left;
-  margin-top: 15px;
+#tentang .tentang-container p {
+  width: 100%;
+  min-width: 0;
+  margin: 0;
+  text-align: center;
+  overflow-wrap: break-word;
+}
+
+@media (min-width: 768px) {
+  #tentang .tentang-container {
+    flex-direction: row;
+    align-items: flex-start;
+    justify-content: flex-start;
+    gap: 20px;
+    text-align: left;
+  }
+
+  #tentang .tentang-container img {
+    width: 220px;
+  }
+
+  #tentang .tentang-container p {
+    text-align: left;
+  }
 }
 
 #pendidikan {
@@ -337,11 +374,6 @@ footer a:hover {
 
   #beranda h1 {
     font-size: 1.65rem;
-  }
-
-  #tentang .tentang-container {
-    flex-direction: column;
-    text-align: center;
   }
 
   button.aksa {
