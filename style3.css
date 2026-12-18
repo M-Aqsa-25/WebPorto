@@ -1,255 +1,350 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
 
 body {
-    max-width: 1000px;
-    margin: 0 auto;
-    padding: 20px;
-    background-color: #0d1117; 
-    color: #c9d1d9; 
-    font-family: 'Fira Code', 'Consolas', 'Courier New', monospace;
-    line-height: 1.6;
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 20px;
+  background-color: #0d1117;
+  color: #c9d1d9;
+  font-family: "Fira Code", "Consolas", "Courier New", monospace;
+  line-height: 1.6;
+  overflow-x: hidden;
 }
 
-h1, h2, h3 {
-    color: #58a6ff; 
-    font-family: 'Fira Code', 'Consolas', monospace;
+h1,
+h2,
+h3 {
+  color: #58a6ff;
+  font-family: "Fira Code", "Consolas", monospace;
+  overflow-wrap: anywhere;
 }
 
-h1::before, h2::before {
-    content: "> "; 
-    color: #2ea043;
+h1::before,
+h2::before {
+  content: "> ";
+  color: #2ea043;
 }
+
 section h2 {
-    text-align: center;
+  text-align: center;
 }
 
 p {
-    font-size: 15px;
+  font-size: 15px;
 }
 
 hr {
-    display: none;
+  display: none;
 }
 
 header {
-    background-color: #161b22;
-    padding: 12px 20px;
-    border-radius: 8px;
-    border: 1px solid #30363d;
-    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
-    margin-bottom: 20px;
+  background-color: #161b22;
+  padding: 12px 18px;
+  border-radius: 8px;
+  border: 1px solid #30363d;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
+  margin-bottom: 20px;
+}
+
+.nav-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.jam-terminal {
+  color: #58a6ff;
+  font-family: monospace;
+  font-size: 13px;
 }
 
 nav ul {
-    list-style-type: none;
-    padding: 0; 
-    margin: 0; 
-    display: flex; 
-    gap: 15px; 
-    justify-content: center;
-    flex-wrap: wrap;
+  list-style-type: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+  flex-wrap: wrap;
 }
 
 nav a {
-    text-decoration: none;
-    color: #8b949e;
-    font-weight: bold;
-    padding: 6px 12px;
-    border-radius: 6px;
-    transition: all 0.2s ease-in-out;
+  text-decoration: none;
+  color: #8b949e;
+  font-weight: bold;
+  font-size: 14px;
+  padding: 6px 10px;
+  border-radius: 6px;
+  transition: all 0.2s ease-in-out;
 }
 
 nav a:hover {
-    background-color: #21262d;
-    color: #3fb950; 
+  background-color: #21262d;
+  color: #3fb950;
 }
 
 section {
-    background-color: #161b22;
-    padding: 25px;
-    margin-bottom: 20px;
-    border-radius: 8px;
-    border: 1px solid #30363d;
-    box-shadow: 0 2px 8px rgba(0,0,0,0.3);
+  background-color: #161b22;
+  padding: 24px;
+  margin-bottom: 20px;
+  border-radius: 8px;
+  border: 1px solid #30363d;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
 }
 
 #beranda {
-    text-align: center;
+  text-align: center;
 }
 
 #beranda h1 {
-    font-size: 2.2;
-    margin-bottom: 10px;
+  font-size: 2.2rem;
+  margin-bottom: 14px;
 }
 
 #beranda button {
-    background-color: #238636;
-    color: #ffffff;
-    border: 1px solid #2ea043;
-    padding: 10px 20px;
-    border-radius: 6px;
-    font-size: 15px;
-    font-family: inherit;
-    cursor: pointer;
-    transition: background 0.2s;
+  background-color: #238636;
+  color: #ffffff;
+  border: 1px solid #2ea043;
+  padding: 10px 20px;
+  border-radius: 6px;
+  font-size: 15px;
+  font-family: inherit;
+  cursor: pointer;
+  transition: background 0.2s;
 }
 
 #beranda button:hover {
-    background-color: #2ea043;
+  background-color: #2ea043;
 }
 
 #tentang {
-    text-align: center;
+  text-align: center;
 }
 
 #tentang img {
-    border-radius: 8px;;
-    width: 200px;
-    height: auto;
+  border-radius: 8px;
+  width: 220px;
+  max-width: 100%;
+  height: auto;
+  flex-shrink: 0;
 }
+
 #tentang .tentang-container {
-    display: flex;
-    align-items: left;
-    justify-content: left;
-    gap: 20px;
-    text-align: center;
-    margin-top: 15px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 20px;
+  text-align: left;
+  margin-top: 15px;
 }
 
 #pendidikan {
-    text-align: center;
+  text-align: center;
+}
+
+.table-wrap {
+  width: 100%;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
 }
 
 #pendidikan table {
-    width: 100%;
-    border-collapse: collapse;
-    margin-top: 15px;
-    background-color: #0d1117;
+  width: 100%;
+  min-width: 460px;
+  border-collapse: collapse;
+  margin-top: 15px;
+  background-color: #0d1117;
 }
 
-#pendidikan th, 
+#pendidikan th,
 #pendidikan td {
-    border: 1px solid #303d38;
-    padding: 12px;
-    text-align: left;
+  border: 1px solid #303d38;
+  padding: 12px;
+  text-align: left;
 }
 
 #pendidikan th {
-    background-color: #21262d;
-    color: #58a6ff;
+  background-color: #21262d;
+  color: #58a6ff;
 }
 
 #keahlian {
-    text-align: center;
+  text-align: center;
 }
 
 #keahlian ol {
-    display: inline-block;
-    text-align: left;
-    background-color: #0d1117;
-    padding: 15px 30px 15px 40px;
-    border-radius: 6px;
-    border: 1px solid #30363d;
+  display: inline-block;
+  text-align: left;
+  background-color: #0d1117;
+  padding: 15px 30px 15px 40px;
+  border-radius: 6px;
+  border: 1px solid #30363d;
+  max-width: 100%;
 }
 
 #proyek article {
-    text-align: center;
-    background-color: #0d1117;
-    border: 1px solid #30363d;
-    padding: 15px;
-    margin-top: 10px;
-    border-radius: 6px;
+  text-align: center;
+  background-color: #0d1117;
+  border: 1px solid #30363d;
+  padding: 16px;
+  margin-top: 10px;
+  border-radius: 6px;
 }
 
 #proyek h3 {
-    color: #3fb950;
+  color: #3fb950;
 }
 
 #proyek a {
-    color: #58a6ff;
+  color: #58a6ff;
+  overflow-wrap: anywhere;
 }
 
 #kontak {
-    text-align: center;
+  text-align: center;
+}
+
+.teks-break {
+  overflow-wrap: anywhere;
 }
 
 #kontak a {
-    color: #58a6ff; 
-    text-decoration: none;
+  color: #58a6ff;
+  text-decoration: none;
 }
 
 #kontak a:hover {
-    text-decoration: underline;
+  text-decoration: underline;
 }
 
 #kontak a:visited {
-    color: #58a6ff; 
+  color: #58a6ff;
 }
 
-.contact-form form input, 
+.contact-form form input,
 .contact-form form textarea {
-    width: 100%;
-    padding: 10px;
-    margin-top: 5px;
-    background-color: #0d1117;
-    color: #c9d1d9;
-    border: 1px solid #30363d;
-    border-radius: 6px;
-    font-family: inherit;
-    box-sizing: border-box;
+  width: 100%;
+  padding: 10px;
+  margin-top: 5px;
+  background-color: #0d1117;
+  color: #c9d1d9;
+  border: 1px solid #30363d;
+  border-radius: 6px;
+  font-family: inherit;
 }
 
-.contact-form form input:focus, 
+.contact-form form input:focus,
 .contact-form form textarea:focus {
-    outline: none;
-    border-color: #58a6ff;
+  outline: none;
+  border-color: #58a6ff;
 }
+
 .contact-form h1 {
-    text-align: center;
+  text-align: center;
 }
+
+.counter-karakter {
+  display: inline-block;
+  margin-top: 6px;
+  font-size: 12px;
+  color: #8b949e;
+}
+
+.pesan-status {
+  font-weight: bold;
+}
+
 button.aksa {
-    background-color: #238636;
-    color: white;
-    border: 1px solid #2ea043;
-    padding: 10px 20px;
-    border-radius: 6px;
-    cursor: pointer;
-    font-family: inherit;
-    margin-top: 10px;
+  width: 100%;
+  max-width: 240px;
+  background-color: #238636;
+  color: white;
+  border: 1px solid #2ea043;
+  padding: 10px 20px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-family: inherit;
+  margin-top: 10px;
 }
 
 button.aksa:hover {
-    background-color: #2ea043;
+  background-color: #2ea043;
 }
 
-/* Footer */
 footer {
-    background-color: #161b22;
-    color: #8b949e;
-    padding: 20px;
-    border-radius: 8px;
-    border: 1px solid #30363d;
-    margin-top: 30px;
-    text-align: center;
+  background-color: #161b22;
+  color: #8b949e;
+  padding: 20px;
+  border-radius: 8px;
+  border: 1px solid #30363d;
+  margin-top: 30px;
+  text-align: center;
 }
 
 footer h3 {
-    color: #58a6ff;
+  color: #58a6ff;
 }
 
 footer ul {
-    list-style-type: none;
-    padding: 0;
-    display: flex;
-    gap: 15px;
-    justify-content: center;
+  list-style-type: none;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  justify-content: center;
 }
 
 footer a {
-    color: #8b949e;
-    text-decoration: none;
+  color: #8b949e;
+  text-decoration: none;
 }
 
 footer a:hover {
-    color: #3fb950;
-    text-decoration: underline;
+  color: #3fb950;
+  text-decoration: underline;
+}
+
+@media (max-width: 600px) {
+  body {
+    padding: 12px;
+  }
+
+  header,
+  section,
+  footer {
+    padding: 16px;
+  }
+
+  .nav-bar {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  nav ul {
+    gap: 6px;
+  }
+
+  nav a {
+    font-size: 12.5px;
+    padding: 5px 8px;
+  }
+
+  #beranda h1 {
+    font-size: 1.65rem;
+  }
+
+  #tentang .tentang-container {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  button.aksa {
+    max-width: 100%;
+  }
 }
